@@ -34,7 +34,7 @@
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "WebApplication",
       "operatingSystem": "Web Browser (Windows, macOS, Linux, iPadOS, Android)",
-      "softwareVersion": "1.5.0",
+      "softwareVersion": "1.6.0",
       "url": "https://exdia.sekitan.net/",
       "screenshot": "https://exdia.sekitan.net/ogp.png",
       "description": "登録・インストール不要でブラウザ上から利用できる無料の鉄道ダイヤ作成・時刻表・車両運用・箱ダイヤ作成 Web アプリケーション。OuDia（.oud / .oud2）の読み込み・書き出しに対応。",
@@ -276,6 +276,7 @@
     <script>
       (function () {
         try {
+          if (/[?&]subwindow=1(?:&|$)/.test(window.location.search || "")) return;
           var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
           if (reduced) return;
           if (sessionStorage.getItem('exdia_web_intro_seen')) return;
@@ -285,9 +286,9 @@
       })();
     </script>
     <!-- EXDIA_WEB_INTRO_HEAD_END -->
-    <script type="module" crossorigin src="./assets/index-SnOZu_jc.js"></script>
+    <script type="module" crossorigin src="./assets/index-C1zvUsti.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/vendor-react-Cn8aukCy.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-xZ3Td5cF.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Boc8V1xE.css">
   </head>
   <body>
     <!-- EXDIA_WEB_INTRO_BODY_START -->
