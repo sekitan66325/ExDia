@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "exdia-cache-";
-const CACHE_NAME = "exdia-cache-v1.9.10";
+const CACHE_NAME = "exdia-cache-v1.9.11";
 
 const CORE_SHELL_URLS = [
   "./",
